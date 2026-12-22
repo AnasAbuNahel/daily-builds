@@ -6,14 +6,13 @@
  *            on the last wage, with part-years in proportion.
  *   Art. 85  on resignation: nothing under 2 years, 1/3 from 2 to 5, 2/3 above 5 and under 10, full from 10.
  *   Art. 87  full award despite leaving: force majeure; a woman within 6 months of marriage or 3 of childbirth.
- *   Art. 80  no award on dismissal for one of the serious causes the article lists.
  *
  * UAE, Federal Decree-Law 33 of 2021, Art. 51 (full-time foreign workers):
  *   21 days' basic wage for each of the first five years, 30 days for each later year, in proportion
  *   for part-years once one year is complete; unpaid absence excluded; capped at two years' wage.
  */
 export type Country = "sa" | "ae";
-export type Reason = "ended" | "resigned" | "protected" | "dismissed";
+export type Reason = "ended" | "resigned" | "protected";
 
 export const DAY = 86_400_000;
 export const FIRST_BAND_YEARS = 5;
@@ -57,7 +56,6 @@ export function lastDayFor(start: number, years: number, unpaidDays = 0): number
 
 export function shareFor(country: Country, reason: Reason, years: number): number {
   if (country === "ae") return years >= AE_MIN_YEARS ? 1 : 0;
-  if (reason === "dismissed") return 0;
   if (reason !== "resigned" || years >= RESIGN.full) return 1;
   if (years > RESIGN.twoThirds) return 1 - THIRD;
   return years >= RESIGN.third ? THIRD : 0;

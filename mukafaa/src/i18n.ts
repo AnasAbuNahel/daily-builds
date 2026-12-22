@@ -69,10 +69,9 @@ export const T: Record<Lang, Copy> = {
     aeHint: "تُحسب المكافأة في الإمارات على الراتب الأساسي وحده، للعامل الأجنبي بدوام كامل.",
     unpaid: "أيام الغياب بدون أجر",
     reason: "سبب انتهاء العمل",
-    reasons: { ended: "انتهاء العقد أو إنهاؤه من صاحب العمل", resigned: "استقالة", protected: "حالة خاصة بمكافأة كاملة", dismissed: "فصل بسبب مخالفة جسيمة" },
+    reasons: { ended: "انتهاء العقد أو إنهاؤه من صاحب العمل", resigned: "استقالة", protected: "حالة خاصة بمكافأة كاملة" },
     reasonHints: {
       protected: "قوة قاهرة، أو عاملة أنهت العقد خلال 6 أشهر من زواجها أو 3 أشهر من الولادة (المادة 87).",
-      dismissed: "الحالات المحددة في المادة 80 فقط.",
     },
     currency: { sa: "ر.س", ae: "د.إ" },
     due: "المبلغ المستحق",
@@ -104,7 +103,7 @@ export const T: Record<Lang, Copy> = {
     copyFailed: "تعذّر النسخ",
     print: "طباعة",
     law: "الأساس النظامي",
-    note: "تقدير للاسترشاد وليس استشارة قانونية. قد يمنحك عقدك أكثر من الحد النظامي، وقد تُخصم مبالغ مستحقة عليك. تبقى بياناتك في متصفحك ولا تُرسل إلى أي مكان.",
+    note: "تقدير للاسترشاد وليس استشارة قانونية، ولا يشمل الفصل التأديبي ولا إنهاء العمل في فترة التجربة. قد يمنحك عقدك أكثر من الحد النظامي، وقد تُخصم مبالغ مستحقة عليك. تبقى بياناتك في متصفحك ولا تُرسل إلى أي مكان.",
     by: "من أعمال أنس أبو نحل",
   },
   en: {
@@ -122,10 +121,9 @@ export const T: Record<Lang, Copy> = {
     aeHint: "The UAE award is based on basic salary only, for full-time foreign workers.",
     unpaid: "Unpaid days of absence",
     reason: "Why the job ended",
-    reasons: { ended: "Contract ended, or the employer ended it", resigned: "Resignation", protected: "Special case with a full award", dismissed: "Dismissal for serious misconduct" },
+    reasons: { ended: "Contract ended, or the employer ended it", resigned: "Resignation", protected: "Special case with a full award" },
     reasonHints: {
       protected: "Force majeure, or a woman leaving within 6 months of marriage or 3 months of childbirth (Article 87).",
-      dismissed: "Only the cases listed in Article 80.",
     },
     currency: { sa: "SAR", ae: "AED" },
     due: "Amount due",
@@ -157,18 +155,18 @@ export const T: Record<Lang, Copy> = {
     copyFailed: "Could not copy",
     print: "Print",
     law: "Legal basis",
-    note: "An estimate for guidance, not legal advice. Your contract may give more than the legal minimum, and amounts you owe may be deducted. Your details stay in your browser and are not sent anywhere.",
+    note: "An estimate for guidance, not legal advice. It does not cover dismissal for misconduct or leaving during probation. Your contract may give more than the legal minimum, and amounts you owe may be deducted. Your details stay in your browser and are not sent anywhere.",
     by: "Built by Anas Abu Nahel",
   },
 };
 
 export const LAW: Record<Country, { label: Record<Lang, string>; url: string }> = {
   sa: {
-    label: { ar: "نظام العمل السعودي، المواد 80 و84 و85 و87", en: "Saudi Labor Law, Articles 80, 84, 85 and 87" },
+    label: { ar: "نظام العمل السعودي، المواد 84 و85 و87", en: "Saudi Labor Law, Articles 84, 85 and 87" },
     url: "https://hrsd.gov.sa/en/knowledge-centre/articles/317",
   },
   ae: {
     label: { ar: "المرسوم بقانون اتحادي رقم 33 لسنة 2021، المادة 51", en: "Federal Decree-Law 33 of 2021, Article 51" },
-    url: "https://u.ae/-/media/Mohre-2024/Federal-DecreeLaw-No-33-of-2021-Regarding-the-Regulation-of-Employment-Relationship-and-its-amendmen.pdf",
+    url: "https://www.mohre.gov.ae/assets/download/3bde4984/Federal%20Decree-Law%20No.%2033%20of%202021%20Regarding%20the%20Regulation%20of%20Employment%20Relationship%20and%20its%20amendments_638990571068264034.pdf.aspx",
   },
 };

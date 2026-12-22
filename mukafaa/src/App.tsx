@@ -28,7 +28,7 @@ function initialDark(): boolean {
   return saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
 }
 const positive = (s: string): number => Math.max(Number(s) || 0, 0);
-const REASONS: Reason[] = ["ended", "resigned", "protected", "dismissed"];
+const REASONS: Reason[] = ["ended", "resigned", "protected"];
 const COUNTRIES: Country[] = ["sa", "ae"];
 
 export default function App(): ReactElement {
