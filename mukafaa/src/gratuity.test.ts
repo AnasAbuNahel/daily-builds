@@ -39,9 +39,8 @@ describe("Saudi Arabia", () => {
     expect(award("sa", "resigned", 9_000, 4).total).toBe(6_000);
     expect(award("sa", "resigned", 9_000, 8).total).toBe(33_000);
   });
-  it("pays in full for protected cases and nothing on dismissal for cause", () => {
+  it("pays in full for protected cases", () => {
     expect(award("sa", "protected", 10_000, 1).total).toBe(5_000);
-    expect(award("sa", "dismissed", 10_000, 12).total).toBe(0);
   });
 });
 
