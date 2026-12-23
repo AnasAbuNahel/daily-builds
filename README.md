@@ -6,6 +6,7 @@ Small, complete web tools by [Anas Abu Nahel](https://anasabunahel.github.io/por
 
 | Date | Project | What it does | Try it |
 |---|---|---|---|
+| 2026-12-23 | [Lawh · لوح](lawh) | Cutting planner for plywood and MDF sheets, with a step-by-step sawing guide | [Live demo](https://anasabunahel.github.io/portfolio/lab/lawh/) |
 | 2026-12-22 | [Mukafaa · مكافأة](mukafaa) | End-of-service award calculator for Saudi Arabia and the UAE | [Live demo](https://anasabunahel.github.io/portfolio/lab/mukafaa/) |
 
 ## Run a project
