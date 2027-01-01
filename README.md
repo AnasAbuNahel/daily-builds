@@ -6,6 +6,7 @@ Small, complete web tools by [Anas Abu Nahel](https://anasabunahel.github.io/por
 
 | Date | Project | What it does | Try it |
 |---|---|---|---|
+| 2027-01-01 | [Tasleem · تسليم](tasleem) | Shows when a fit-out project will be handed over, and which tasks hold it up | [Live demo](https://anasabunahel.github.io/portfolio/lab/tasleem/) |
 | 2026-12-31 | [Mishwar · مشوار](mishwar) | Turns pasted customer locations into an ordered delivery round for each driver, with arrival times | [Live demo](https://anasabunahel.github.io/portfolio/lab/mishwar/) |
 | 2026-12-30 | [Shahna · شحنة](shahna) | Finds the container your cartons need and shows how to load them, wall by wall | [Live demo](https://anasabunahel.github.io/portfolio/lab/shahna/) |
 | 2026-12-29 | [Muayana · معاينة](muayana) | Records a rental car's damage at pickup and return on a drawing, then settles the deposit | [Live demo](https://anasabunahel.github.io/portfolio/lab/muayana/) |
